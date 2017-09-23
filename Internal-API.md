@@ -46,3 +46,63 @@ curl "https://example.com/api/v1/reset_password"
   -d '{"secret": "<secret code>", "email": "joe.smith@example.com", "password": "<secret>"}'
 ```
 
+# Generate API Key and Secret
+
+```shell
+curl "https://example.com/api/v1/users/<ID>/keys"
+  -X POST
+  -H 'Authorization: Bearer <JWT...>'
+  -d '{"purpose": "<Purpose>"}'
+```
+
+The above API call returns the API key and secret.
+
+```json
+{
+  "api_key": "[...]",
+  "api_secret": "[...]"
+}
+```
+
+# Revoke API Key
+
+```shell
+curl "https://example.com/api/v1/users/<ID>/keys/<API-KEY>"
+  -X DELETE
+  -H 'Authorization: Bearer <JWT...>'
+```
+
+# List API Keys
+
+```shell
+curl "https://example.com/api/v1/users/<ID>/keys"
+  -X GET
+  -H 'Authorization: Bearer <JWT...>'
+```
+```
+{
+  "links": {
+    "self": "https://example.com/api/v1/users/3245/keys"
+  },
+  "data": [{
+    "type": "keys",
+    "id": 1,
+    "attributes": {
+      "purpose": "Some purpose"
+    },
+    "links": {
+      "self": "https://example.com/api/v1/users/3245/keys/1"
+    },
+  },
+  {
+    "type": "keys",
+    "id": 2,
+    "attributes": {
+      "purpose": "Some other purpose"
+    },
+    "links": {
+      "self": "https://example.com/api/v1/users/3245/keys/2"
+    },
+  }]   
+}
+```
