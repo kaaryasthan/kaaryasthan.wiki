@@ -12,7 +12,7 @@
 3. Item
 4. Discussion
 5. Comment
-6. Assignee
+6. Member (Creator, Assignee, Follower)
 7. State (Open/Closed)
 8. Label
 9. Milestone
