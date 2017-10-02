@@ -1,0 +1,1 @@
+- https://24ways.org/2010/calculating-color-contrast/#author
