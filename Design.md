@@ -1,7 +1,18 @@
 # Roles
 
-1. Maintainer
-2. Owner
-3. Admin
-4. Manager
-5. Member
+1. Owner
+2. Admin
+3. Manager
+4. Member
+
+# Major Entities
+
+1. Organization
+2. Project
+3. Item
+4. Discussion
+5. Comment
+6. Assignee
+7. State (Open/Closed)
+8. Label
+9. Milestone
