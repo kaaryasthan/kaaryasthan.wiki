@@ -47,7 +47,7 @@ Project dashboard.
 
 List of all items with pagination.
 
-## /{project-name}/{item-num}
+## /{item-num}
 
 Item details.
 
