@@ -62,3 +62,20 @@ Milestone details.
 ## /{project-name}/labels
 
 List of all labels.
+
+# Search
+
+Search perform full text search across item title, item description, discussions, and comments. Search also supports filter other fields like assignee, labels, milestones etc. Ordering can be performed by three ways: best match, recently updated, and least recently updated.
+
+Supported fields: label, milestone, author, assignee, created, updated, state, comments, mentions
+
+Fields can be repeated.
+
+Examples:
+
+```
+hello world
+hello world label:priority === hello world AND label:priority
+hello world OR label:priority
+hello world NOT label:priority
+```
