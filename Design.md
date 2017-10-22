@@ -69,11 +69,14 @@ Search perform full text search across item title, item description, discussions
 
 Supported fields: project, label, milestone, author, editor, created, updated, assignee, subscriber, subscribers, state, discussions, comments, mention, discussion_author, discussion_editor, discussion_created, discussion_updated, comment_author, comment_editor, comment_created, comment_updated
 
+Space between field operations and/or text entry is treated as `AND`. The second and third example are equal.
+
 Examples:
 
 ```
 hello world
-hello world label:priority === hello world AND label:priority
+hello world label:priority
+hello world AND label:priority
 hello world OR label:priority
 hello world NOT label:priority
 ```
@@ -101,4 +104,12 @@ Example:
 
 ```
 hello world label:priority/1 label:bug
+```
+
+Operations on fields can be grouped using brackets.
+
+Example:
+
+```
+hello world (label:priority/1 label:bug OR label:feature) AND (discussions:>4 comments:>5)
 ```
