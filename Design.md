@@ -67,7 +67,7 @@ List of all labels.
 
 Search perform full text search across item title, item description, discussions, and comments. Search also supports filter other fields like assignee, labels, milestones etc. Ordering can be performed by three ways: best match, recently updated, and least recently updated.
 
-Supported fields: label, milestone, author, assignee, created, updated, state, comments, mentions
+Supported fields: project, label, milestone, author, editor, created, updated, assignee, state, discussions, comments, mentions, discussion_author, discussion_editor, discussion_created, discussion_updated, comment_author, comment_editor, comment_created, comment_updated
 
 Fields can be repeated.
 
