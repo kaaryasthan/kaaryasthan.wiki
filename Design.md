@@ -67,9 +67,7 @@ List of all labels.
 
 Search perform full text search across item title, item description, discussions, and comments. Search also supports filter other fields like assignee, labels, milestones etc. Ordering can be performed by three ways: best match, recently updated, and least recently updated.
 
-Supported fields: project, label, milestone, author, editor, created, updated, assignee, state, discussions, comments, mentions, discussion_author, discussion_editor, discussion_created, discussion_updated, comment_author, comment_editor, comment_created, comment_updated
-
-Fields can be repeated.
+Supported fields: project, label, milestone, author, editor, created, updated, assignee, subscriber, subscribers, state, discussions, comments, mention, discussion_author, discussion_editor, discussion_created, discussion_updated, comment_author, comment_editor, comment_created, comment_updated
 
 Examples:
 
@@ -78,4 +76,29 @@ hello world
 hello world label:priority === hello world AND label:priority
 hello world OR label:priority
 hello world NOT label:priority
+```
+
+Fields supporting `>` & `<` operators: created, updated, discussions, comments, subscribers, discussion_created, discussion_updated, comment_created, comment_updated
+
+Example:
+
+```
+hello world discussions:>6
+hello world created:>2017-01-05
+```
+
+Fields supporting range (`..`) operator: discussions, comments, subscribers
+
+Example:
+
+```
+hello world discussions:3..7
+```
+
+Fields can be repeated.
+
+Example:
+
+```
+hello world label:priority/1 label:bug
 ```
