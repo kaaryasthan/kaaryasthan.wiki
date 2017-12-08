@@ -33,21 +33,17 @@ Comments are part of a discussion.  These are the replies added under a discussi
 ## /
 
 If the user is not logged in, the landing page will contain login and registration forms.
-The landing page shows a dashboard for logged in user. They can navigate to other pages from the landing page.
+The landing page shows recent items and common navigation bar.
 
 ## /projects
 
 List of all projects.
 
-## /{project-name}
+## /projects/{project-name}
 
 Project dashboard.
 
-## /{project-name}/items
-
-List of all items with pagination.
-
-## /{item-num}
+## /items/{item-num}
 
 Item details.
 
