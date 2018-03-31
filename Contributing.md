@@ -1,6 +1,6 @@
 # Contributing to Kaaryasthan
 
-This document provides all the details required for a contributor.
+This document provides all the details required for a contributor.  The [CONTRIBUTING.md](https://github.com/kaaryasthan/kaaryasthan/blob/master/CONTRIBUTING.md) has some basic information.
 
 To set up the development environment, you can follow the instructions in the [README.md](https://github.com/kaaryasthan/kaaryasthan/blob/master/README.md).
 
