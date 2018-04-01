@@ -13,3 +13,7 @@
 
 - https://github.com/wadahiro/gitss/blob/a3e5decdeab78bbee2239a080f5667ad29462af7/server/indexer/bleve_indexer.go
 - https://github.com/turtlemonvh/biblescholar/blob/master/search/server/alexaHandlers.go
+
+## Angular
+
+- http://www.talkingdotnet.com/bind-select-dropdown-list-in-angular-js-2/
