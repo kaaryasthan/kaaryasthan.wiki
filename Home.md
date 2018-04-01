@@ -6,6 +6,6 @@ This wiki contains documentation for developers (contributors & integrators) wor
 
 Feel free to edit these pages!
 
-## Featured Pages
+### Featured Pages
 
 - [[Contributing]]
