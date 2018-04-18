@@ -8,17 +8,17 @@
 
 ## User
 
-A user could be a Creator, Assignee, and Subscriber. A user will be having one role (Admin, Manager, Member). 
+A user could be a Creator, Assignee, and Subscriber. A user should have one role (Admin, Manager, Member). 
 
 ## Project
+
+## Milestone
 
 ## Label
 
 ## Item
 
 Tasks & issues are called items. An item could be either in Open state or Closed state.
-
-## Milestone
 
 ## Discussion
 
@@ -42,6 +42,10 @@ List of all projects.
 ## /projects/{project-name}
 
 Project dashboard.
+
+## /items
+
+Items' search results. Search can be performed from anywhere, but this will be search results page.
 
 ## /items/{item-num}
 
