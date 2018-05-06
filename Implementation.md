@@ -23,3 +23,7 @@
 ## Angular
 
 - http://www.talkingdotnet.com/bind-select-dropdown-list-in-angular-js-2/
+
+## jsonapi.org
+
+- https://nordicapis.com/the-benefits-of-using-json-api/
