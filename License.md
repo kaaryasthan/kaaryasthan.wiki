@@ -1,1 +1,1 @@
-Kaaryasthan is under MIT License
+Kaaryasthan is under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0)
